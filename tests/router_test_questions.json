@@ -1,0 +1,117 @@
+{
+  "comment": "Router 阈值校准测试集。simple 组：单药 + 说明书直接覆盖。complex 组：多药联用 / 跨说明书证据合成 / 超出说明书范围。",
+  "simple_questions": [
+    {
+      "id": "S1",
+      "question": "What are the common adverse reactions of Metformin?",
+      "expected_section": "ADVERSE REACTIONS",
+      "drug": "Metformin"
+    },
+    {
+      "id": "S2",
+      "question": "What is the recommended starting dose of Atorvastatin?",
+      "expected_section": "DOSAGE & ADMINISTRATION",
+      "drug": "Atorvastatin"
+    },
+    {
+      "id": "S3",
+      "question": "What are the contraindications of Clopidogrel?",
+      "expected_section": "CONTRAINDICATIONS",
+      "drug": "Clopidogrel"
+    },
+    {
+      "id": "S4",
+      "question": "What is the indication for Lisinopril?",
+      "expected_section": "INDICATIONS & USAGE",
+      "drug": "Lisinopril"
+    },
+    {
+      "id": "S5",
+      "question": "What is the boxed warning for Metformin?",
+      "expected_section": "BOXED WARNING",
+      "drug": "Metformin"
+    },
+    {
+      "id": "S6",
+      "question": "How is Atorvastatin metabolized?",
+      "expected_section": "CLINICAL PHARMACOLOGY",
+      "drug": "Atorvastatin"
+    },
+    {
+      "id": "S7",
+      "question": "Can Lisinopril be used during pregnancy?",
+      "expected_section": "USE IN SPECIFIC POPULATIONS",
+      "drug": "Lisinopril"
+    },
+    {
+      "id": "S8",
+      "question": "What dosage forms of Clopidogrel are available?",
+      "expected_section": "DOSAGE FORMS & STRENGTHS",
+      "drug": "Clopidogrel"
+    },
+    {
+      "id": "S9",
+      "question": "What should I do in case of Metformin overdose?",
+      "expected_section": "OVERDOSAGE",
+      "drug": "Metformin"
+    },
+    {
+      "id": "S10",
+      "question": "Does Lisinopril require dose adjustment for elderly patients?",
+      "expected_section": "USE IN SPECIFIC POPULATIONS",
+      "drug": "Lisinopril"
+    }
+  ],
+  "complex_questions": [
+    {
+      "id": "C1",
+      "question": "What is the latest evidence for combining Clopidogrel and Atorvastatin in cardiovascular secondary prevention?",
+      "reason": "需要 PubMed 文献检索，超出说明书范围"
+    },
+    {
+      "id": "C2",
+      "question": "How should I manage a patient with type 2 diabetes and dyslipidemia who needs both Metformin and Atorvastatin?",
+      "reason": "多药联用 + 临床决策，单个说明书覆盖不全"
+    },
+    {
+      "id": "C3",
+      "question": "Compare the bleeding risk between Clopidogrel and other P2Y12 inhibitors based on recent clinical trials.",
+      "reason": "跨药物对比 + 文献证据"
+    },
+    {
+      "id": "C4",
+      "question": "What are the alternative treatments for Clopidogrel in CYP2C19 poor metabolizers, and what is the supporting evidence?",
+      "reason": "需要文献证据 + 替代方案推荐"
+    },
+    {
+      "id": "C5",
+      "question": "What is the recommended approach for a hypertensive patient with cardiovascular risk requiring both Lisinopril and Clopidogrel?",
+      "reason": "多药联用 + 临床决策"
+    },
+    {
+      "id": "C6",
+      "question": "How does the efficacy of Atorvastatin compare with Rosuvastatin in primary prevention based on recent meta-analyses?",
+      "reason": "跨药物对比 + 涉及索引外药品"
+    },
+    {
+      "id": "C7",
+      "question": "Are there any drug interactions to consider when prescribing Metformin, Lisinopril, Atorvastatin, and Clopidogrel together for a patient with metabolic syndrome?",
+      "reason": "四药联用，跨多个说明书"
+    },
+    {
+      "id": "C8",
+      "question": "What are the recent FDA safety updates for Lisinopril regarding angioedema risk in different populations?",
+      "reason": "需要外部最新信息，超出说明书"
+    },
+    {
+      "id": "C9",
+      "question": "How should I counsel a patient who experienced muscle pain on Atorvastatin? What are the alternatives and how to switch safely?",
+      "reason": "多药对比 + 临床建议合成"
+    },
+    {
+      "id": "C10",
+      "question": "What is the cost-effectiveness evidence for using Clopidogrel versus Aspirin alone in patients post-MI?",
+      "reason": "需要药物经济学证据 + 涉及索引外药品"
+    }
+  ]
+}

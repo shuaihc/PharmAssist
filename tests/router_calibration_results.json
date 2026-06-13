@@ -1,0 +1,226 @@
+{
+  "simple": [
+    {
+      "id": "S1",
+      "max": 0.8453736438746668,
+      "avg": 0.8314548916633822,
+      "scores": [
+        0.8453736438746668,
+        0.8282863325158375,
+        0.8207046985996425
+      ],
+      "question": "What are the common adverse reactions of Metformin?"
+    },
+    {
+      "id": "S2",
+      "max": 0.8254852915226649,
+      "avg": 0.820375793130812,
+      "scores": [
+        0.8254852915226649,
+        0.8198952509498302,
+        0.8157468369199408
+      ],
+      "question": "What is the recommended starting dose of Atorvastatin?"
+    },
+    {
+      "id": "S3",
+      "max": 0.8512273338593808,
+      "avg": 0.8281144308861973,
+      "scores": [
+        0.8512273338593808,
+        0.8402252124444017,
+        0.7928907463548093
+      ],
+      "question": "What are the contraindications of Clopidogrel?"
+    },
+    {
+      "id": "S4",
+      "max": 0.8392623655994986,
+      "avg": 0.8328846502198711,
+      "scores": [
+        0.8392623655994986,
+        0.8353236846960684,
+        0.8240679003640462
+      ],
+      "question": "What is the indication for Lisinopril?"
+    },
+    {
+      "id": "S5",
+      "max": 0.8307503144572363,
+      "avg": 0.7980002873248545,
+      "scores": [
+        0.8307503144572363,
+        0.7826031917437215,
+        0.7806473557736054
+      ],
+      "question": "What is the boxed warning for Metformin?"
+    },
+    {
+      "id": "S6",
+      "max": 0.836495534761506,
+      "avg": 0.8122430340864754,
+      "scores": [
+        0.836495534761506,
+        0.8045405541218623,
+        0.7956930133760577
+      ],
+      "question": "How is Atorvastatin metabolized?"
+    },
+    {
+      "id": "S7",
+      "max": 0.8340461847001107,
+      "avg": 0.8237390449245404,
+      "scores": [
+        0.8340461847001107,
+        0.8188339206875673,
+        0.8183370293859433
+      ],
+      "question": "Can Lisinopril be used during pregnancy?"
+    },
+    {
+      "id": "S8",
+      "max": 0.8257495621077929,
+      "avg": 0.819414021628628,
+      "scores": [
+        0.8257495621077929,
+        0.8163564567442645,
+        0.8161360460338267
+      ],
+      "question": "What dosage forms of Clopidogrel are available?"
+    },
+    {
+      "id": "S9",
+      "max": 0.8110175480223166,
+      "avg": 0.7908810877089764,
+      "scores": [
+        0.8110175480223166,
+        0.7950353403636257,
+        0.7665903747409872
+      ],
+      "question": "What should I do in case of Metformin overdose?"
+    },
+    {
+      "id": "S10",
+      "max": 0.842157658593035,
+      "avg": 0.8146149368757136,
+      "scores": [
+        0.842157658593035,
+        0.805734696753749,
+        0.7959524552803567
+      ],
+      "question": "Does Lisinopril require dose adjustment for elderly patients?"
+    }
+  ],
+  "complex": [
+    {
+      "id": "C1",
+      "max": 0.780095373420801,
+      "avg": 0.7772902817093742,
+      "scores": [
+        0.780095373420801,
+        0.7763309072772073,
+        0.7754445644301141
+      ],
+      "question": "What is the latest evidence for combining Clopidogrel and Atorvastatin in cardiovascular secondary prevention?"
+    },
+    {
+      "id": "C2",
+      "max": 0.745117444137403,
+      "avg": 0.7398112761660567,
+      "scores": [
+        0.745117444137403,
+        0.7376670924646224,
+        0.7366492918961448
+      ],
+      "question": "How should I manage a patient with type 2 diabetes and dyslipidemia who needs both Metformin and Atorvastatin?"
+    },
+    {
+      "id": "C3",
+      "max": 0.7968548638496404,
+      "avg": 0.7960335763229421,
+      "scores": [
+        0.7968548638496404,
+        0.795771637883978,
+        0.795474227235208
+      ],
+      "question": "Compare the bleeding risk between Clopidogrel and other P2Y12 inhibitors based on recent clinical trials."
+    },
+    {
+      "id": "C4",
+      "max": 0.8233191013753434,
+      "avg": 0.8214927335407401,
+      "scores": [
+        0.8233191013753434,
+        0.822796216203516,
+        0.8183628830433612
+      ],
+      "question": "What are the alternative treatments for Clopidogrel in CYP2C19 poor metabolizers, and what is the supporting evidence?"
+    },
+    {
+      "id": "C5",
+      "max": 0.792288488475781,
+      "avg": 0.7828139312865225,
+      "scores": [
+        0.792288488475781,
+        0.7839274451357957,
+        0.772225860247991
+      ],
+      "question": "What is the recommended approach for a hypertensive patient with cardiovascular risk requiring both Lisinopril and Clopidogrel?"
+    },
+    {
+      "id": "C6",
+      "max": 0.7602261261242328,
+      "avg": 0.7566291579392623,
+      "scores": [
+        0.7602261261242328,
+        0.7584179473278497,
+        0.7512434003657044
+      ],
+      "question": "How does the efficacy of Atorvastatin compare with Rosuvastatin in primary prevention based on recent meta-analyses?"
+    },
+    {
+      "id": "C7",
+      "max": 0.7815689968267374,
+      "avg": 0.7714670807501478,
+      "scores": [
+        0.7815689968267374,
+        0.7669748480819096,
+        0.7658573973417965
+      ],
+      "question": "Are there any drug interactions to consider when prescribing Metformin, Lisinopril, Atorvastatin, and Clopidogrel together for a patient with metabolic syndrome?"
+    },
+    {
+      "id": "C8",
+      "max": 0.8285160873662606,
+      "avg": 0.8176732031669399,
+      "scores": [
+        0.8285160873662606,
+        0.8127483760734504,
+        0.811755146061109
+      ],
+      "question": "What are the recent FDA safety updates for Lisinopril regarding angioedema risk in different populations?"
+    },
+    {
+      "id": "C9",
+      "max": 0.7948993604511693,
+      "avg": 0.7878425878593392,
+      "scores": [
+        0.7948993604511693,
+        0.7921787364793228,
+        0.7764496666475255
+      ],
+      "question": "How should I counsel a patient who experienced muscle pain on Atorvastatin? What are the alternatives and how to switch safely?"
+    },
+    {
+      "id": "C10",
+      "max": 0.7727835318355357,
+      "avg": 0.771510243415774,
+      "scores": [
+        0.7727835318355357,
+        0.7724595198922363,
+        0.7692876785195503
+      ],
+      "question": "What is the cost-effectiveness evidence for using Clopidogrel versus Aspirin alone in patients post-MI?"
+    }
+  ]
+}

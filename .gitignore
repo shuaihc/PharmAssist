@@ -1,0 +1,71 @@
+# --- Secrets & local config ---
+.env
+.env.*
+!.env.example
+
+# --- Generated artifacts ---
+storage/
+*.log
+
+# --- Data subset policy ---
+# 仅公开 2 份示例 label（Clopidogrel + Lisinopril）。
+# 完整 4 药数据集如评审需要，联系作者索取。
+data/xml/
+data/drug_labels/*.json
+!data/drug_labels/52902cfe-2863-490a-b700-3f47dfe3cf50.json
+!data/drug_labels/8f20acd7-2635-4a9b-b732-2a84ea93dea7.json
+
+# --- Claude Code workspace ---
+.claude/
+CLAUDE.MD
+CLAUDE.md
+plan.md
+
+# --- Private dev notes ---
+devlogs/
+
+# --- VS Code local workspace ---
+.history/
+.vscode/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Virtual envs ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Test / coverage ---
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# --- Notebooks ---
+.ipynb_checkpoints/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
